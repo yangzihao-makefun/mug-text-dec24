@@ -30,5 +30,7 @@ def main():
 if __name__ == "__main__":
     main()
 
+# Second revision Dec 24: ran locally, mug text in one
+# line; output verified.
 # Revision pass Dec 24: Dave's cup is the betrayal detail;
 # the 3:05 deadline stays, line unchanged.
